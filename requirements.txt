@@ -1,0 +1,11 @@
+# QQBrowser MCP 运行时依赖
+websocket-client>=1.6
+
+# 测试（RUN.md 的 pytest 路径需要）
+pytest>=7.0
+
+# 可选：V-G03 真实鼠标点击方案需要，当前未使用
+# playwright>=1.50
+
+# 可选：外置插件原生 CLI（跳过浏览器直接控制键盘）
+# hidapi>=0.14

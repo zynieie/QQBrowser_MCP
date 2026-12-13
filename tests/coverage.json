@@ -1,0 +1,52 @@
+{
+  "Network.enable": [
+    "cdp_utils.py",
+    "demo_read_cookie.py",
+    "pan_login_helper.py"
+  ],
+  "Network.setCookie": [
+    "mcp_server.py"
+  ],
+  "Page.captureScreenshot": [
+    "cdp_utils.py"
+  ],
+  "Page.enable": [
+    "cdp_utils.py"
+  ],
+  "Page.navigate": [
+    "amap_nanshan.py",
+    "demo_open_minimax.py",
+    "diag_3d_shot.py",
+    "fetch_ox_alpha.py",
+    "find_ox_alpha.py",
+    "mcp_server.py",
+    "pan_login_helper.py",
+    "probe_iwara_list.py",
+    "probe_iwara_video.py"
+  ],
+  "Runtime.enable": [
+    "probe_iwara_list.py",
+    "probe_iwara_video.py"
+  ],
+  "Runtime.evaluate": [
+    "cdp_utils.py"
+  ],
+  "Storage.getCookies": [
+    "demo_read_cookie.py",
+    "mcp_server.py",
+    "pan_login_helper.py"
+  ],
+  "Target.attachToTarget": [
+    "cdp_utils.py"
+  ],
+  "Target.closeTarget": [
+    "cdp_utils.py"
+  ],
+  "Target.createTarget": [
+    "cdp_utils.py"
+  ],
+  "Target.detachFromTarget": [
+    "cdp_utils.py",
+    "demo_read_cookie.py"
+  ]
+}
